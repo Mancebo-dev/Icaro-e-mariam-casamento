@@ -43,8 +43,8 @@ export const LocationSection: React.FC = () => {
               </p>
             </div>
 
-            <div className="flex w-full justify-center mt-3 mb-3 z-10">
-              <p className="font-petit-formal text-[85px] md:text-[96px] text-white leading-[0.9] drop-shadow-[-4px_6px_12px_rgba(0,0,0,0.4)]">
+            <div className="flex w-full justify-center mt-2 mb-2 z-10">
+              <p className="font-libre-caslon text-[72px] md:text-[82px] text-white leading-[0.95] tracking-wide drop-shadow-[-4px_6px_12px_rgba(0,0,0,0.4)]">
                 06.03.27
               </p>
             </div>

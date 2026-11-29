@@ -206,7 +206,7 @@ export const ScheduleModal: React.FC<ScheduleModalProps> = ({ isOpen, onClose })
                 </div>
                 <div className="timeline-content from-right w-[38%] flex justify-start opacity-0">
                   <div className="text-left pl-2">
-                    <p className="font-petit-formal text-2xl text-[#e7376f]">19:30</p>
+                    <p className="font-petit-formal text-2xl text-[#e7376f]">19:00</p>
                     <p className="font-libre-caslon text-gray-500 text-sm italic">Drinks e Músicas</p>
                   </div>
                 </div>
@@ -216,7 +216,7 @@ export const ScheduleModal: React.FC<ScheduleModalProps> = ({ isOpen, onClose })
               <div className="flex items-center w-full justify-between h-28">
                 <div className="timeline-content from-left w-[38%] flex justify-end opacity-0">
                   <div className="text-right pr-2">
-                    <p className="font-petit-formal text-2xl text-[#e7376f]">21:00</p>
+                    <p className="font-petit-formal text-2xl text-[#e7376f]">22:00</p>
                     <p className="font-libre-caslon text-gray-500 text-sm italic"></p>
                   </div>
                 </div>

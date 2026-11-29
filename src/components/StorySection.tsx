@@ -44,6 +44,7 @@ export const StorySection: React.FC = () => {
       className="bg-[url('/story_img.jpeg')] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center py-16 min-h-[100dvh] relative w-full overflow-hidden"
     >
       <div className="bg-[#fd710b] absolute inset-0 opacity-20" />
+      <div className="absolute top-0 inset-x-0 h-20 bg-gradient-to-b from-[#c95205]/45 to-transparent pointer-events-none" />
       <div className="flex flex-col items-center relative max-w-[430px] w-full px-6">
 
         {/* Title */}
@@ -68,12 +69,9 @@ export const StorySection: React.FC = () => {
                   <div className="relative w-[120px] h-[100px] shrink-0 rounded-2xl overflow-hidden shadow-lg border-2 border-white/20">
                     <img
                       src={story.image}
-                      alt={`Momento ${story.number}`}
+                      alt={story.title}
                       className="w-full h-full object-cover"
                     />
-                    <div className="absolute bottom-2 right-2 bg-black/50 backdrop-blur-sm rounded px-2 py-0.5">
-                      <span className="font-outfit text-white text-[10px] font-bold">{story.number}</span>
-                    </div>
                   </div>
                 )}
 

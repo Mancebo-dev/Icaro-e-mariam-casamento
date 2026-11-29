@@ -6,6 +6,8 @@
     --font-petit-formal: 'Petit Formal Script', cursive;
     --font-libre-caslon: 'Libre Caslon Display', serif;
     --font-outfit: 'Outfit', sans-serif;
+    --font-fira-code: 'Fira Code', monospace;
+    --font-monsieur: 'Monsieur La Doulaise', cursive;
     
     --color-primary-pink: #e7386d;
     --color-primary-crimson: #ff0051;
@@ -41,6 +43,14 @@
 
 .font-outfit {
   font-family: 'Outfit', sans-serif;
+}
+
+.font-fira-code {
+  font-family: 'Fira Code', monospace;
+}
+
+.font-monsieur {
+  font-family: 'Monsieur La Doulaise', cursive;
 }
 
 /* Keyframe Animations */

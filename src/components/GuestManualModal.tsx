@@ -1,10 +1,33 @@
 import React from 'react';
-import { X } from 'lucide-react';
+import {
+  X,
+  Clock,
+  UserX,
+  CameraOff,
+  Wine,
+  HeartHandshake,
+  ShieldAlert,
+  Flower2,
+  Cake,
+  Camera,
+} from 'lucide-react';
 
 interface GuestManualModalProps {
   isOpen: boolean;
   onClose: () => void;
 }
+
+const importantTips = [
+  { icon: Clock, text: 'Seja pontual' },
+  { icon: UserX, text: 'Convidado não convida' },
+  { icon: CameraOff, text: 'Não atrapalhe o fotógrafo' },
+  { icon: Wine, text: 'Aproveite bastante' },
+  { icon: HeartHandshake, text: 'Não saia sem se despedir dos noivos' },
+  { icon: ShieldAlert, text: 'Evite confusões' },
+  { icon: Flower2, text: 'Não leve itens de decoração' },
+  { icon: Cake, text: 'Não ataque a mesa de doces' },
+  { icon: Camera, text: 'Tire fotos e nos marque no Instagram' },
+];
 
 export const GuestManualModal: React.FC<GuestManualModalProps> = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
@@ -41,9 +64,9 @@ export const GuestManualModal: React.FC<GuestManualModalProps> = ({ isOpen, onCl
             <div className="flex flex-col w-full relative">
               <div className="w-full h-[180px] rounded-3xl overflow-hidden mb-6 shadow-md relative group">
                 <img
-                  src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80"
+                  src="/assets/traje-mulheres.jpg"
                   alt="Vestido elegante"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-[center_28%] group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-black/20" />
                 <div className="absolute inset-0 flex flex-col items-center justify-center">
@@ -68,9 +91,9 @@ export const GuestManualModal: React.FC<GuestManualModalProps> = ({ isOpen, onCl
             <div className="flex flex-col w-full relative">
               <div className="w-full h-[180px] rounded-3xl overflow-hidden mb-6 shadow-md relative group">
                 <img
-                  src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=600&q=80"
+                  src="/assets/traje-homens.jpg"
                   alt="Traje masculino"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-[center_26%] group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-black/20" />
                 <div className="absolute inset-0 flex flex-col items-center justify-center">
@@ -85,12 +108,38 @@ export const GuestManualModal: React.FC<GuestManualModalProps> = ({ isOpen, onCl
                 <div className="flex items-stretch gap-2">
                   <div className="w-1 bg-[#e7376f] rounded-full shrink-0" />
                   <p className="font-outfit text-[#e7376f] font-medium text-[14px] py-1">
-                    Obs: Não use bege.
+                    Obs: Não use bege nem verde.
                   </p>
                 </div>
               </div>
             </div>
 
+          </div>
+
+          {/* Dicas Importantes */}
+          <div className="w-full border-t border-gray-200/80 pt-8 mb-12 flex flex-col items-center">
+            <p className="font-outfit text-[#e7376f] uppercase tracking-[0.25em] text-xs font-medium mb-5 text-center">
+              Dicas Importantes
+            </p>
+            <div className="w-full flex flex-col gap-2.5">
+              {importantTips.map((tip, index) => {
+                const Icon = tip.icon;
+                return (
+                  <div
+                    key={index}
+                    className="w-full bg-white rounded-xl px-4 py-3.5 flex items-center gap-3.5 border border-gray-200/80 shadow-[0_1px_2px_rgba(0,0,0,0.03)]"
+                  >
+                    <Icon
+                      className="w-[18px] h-[18px] text-[#e7376f] shrink-0"
+                      strokeWidth={1.6}
+                    />
+                    <span className="font-libre-caslon text-gray-700 text-[15px] leading-snug">
+                      {tip.text}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
           </div>
 
           <div className="flex flex-col items-center mb-6">

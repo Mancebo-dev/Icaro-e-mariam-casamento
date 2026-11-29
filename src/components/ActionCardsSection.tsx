@@ -13,25 +13,28 @@ export const ActionCardsSection: React.FC<ActionCardsSectionProps> = ({
     {
       title: "Manual do Convidado",
       onClick: onOpenManual,
-      image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/manual-convidado-card.jpg",
+      bgPosition: "bg-[center_30%]",
       isLink: false
     },
     {
       title: "Lista de Presentes",
       href: "https://queromeupresente.com.br/l/cW1wNTc1#productsGrid",
-      image: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/lista-presentes-card.jpg",
+      bgPosition: "bg-[center_40%]",
       isLink: true
     },
     {
       title: "Confirmar Presença",
       href: "https://sites.wedy.com/icaro-mariam/confirmacao-de-presenca",
-      image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/confirmar-presenca-card.jpg",
       isLink: true
     },
     {
       title: "Cronograma",
       onClick: onOpenSchedule,
-      image: "https://images.unsplash.com/photo-1509927083803-4bd519298ac4?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/cronograma-card.jpg",
+      bgPosition: "bg-[center_72%]",
       isLink: false
     }
   ];
@@ -56,7 +59,7 @@ export const ActionCardsSection: React.FC<ActionCardsSectionProps> = ({
               <>
                 {/* Background Image */}
                 <div
-                  className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
+                  className={`absolute inset-0 bg-cover ${card.bgPosition ?? 'bg-center'} transition-transform duration-1000 group-hover:scale-110`}
                   style={{ backgroundImage: `url('${card.image}')` }}
                 />
 
